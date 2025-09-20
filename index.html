@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+  <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="flowers">Flowers</button>
+    <button data-filter="travel">Travel</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="skies">Skies</button>
+    <button data-filter="moon">Moon</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <!-- Flowers -->
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600" alt="Flowers 1" data-category="flowers">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Flowers 2" data-category="flowers">
+    <img src="https://images.unsplash.com/photo-1509043759401-136742328bb3?w=600" alt="Flowers 3" data-category="flowers">
+    <img src="flower 4.jpg" alt="Flowers 4" data-category="flowers">
+    <img src="flower1.jpg" alt="Flowers 5" data-category="flowers">
+    <img src="flower 6.jpg" alt="Flowers 6" data-category="flowers">
+
+    <!-- Travel -->
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Travel 1" data-category="travel">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Travel 2" data-category="travel">
+    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=600" alt="Travel 3" data-category="travel">
+    <img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?w=600" alt="Travel 4" data-category="travel">
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600" alt="Travel 5" data-category="travel">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Travel 6" data-category="travel">
+
+    <!-- Nature -->
+    <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=600" alt="Nature 1" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Nature 2" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Nature 3" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600" alt="Nature 4" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Nature 5" data-category="nature">
+    <img src="nature 6.jpg" alt="Nature 6" data-category="nature">
+
+    <!-- Skies -->
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Skies 1" data-category="skies">
+    <img src="sky 2.jpg" alt="Skies 2" data-category="skies">
+    <img src="sky 3.jpg" alt="Skies 3" data-category="skies">
+    <img src="sky 4.jpg" alt="Skies 4" data-category="skies">
+    <img src="sky 5.jpg" alt="Skies 5" data-category="skies">
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600" alt="Skies 6" data-category="skies">
+
+    <!-- Moon -->
+    <img src="moon 1.jpg" alt="Moon 1" data-category="moon">
+    <img src="moon 2.jpg" alt="Moon 2" data-category="moon">
+    <img src="moon 3.jpg" alt="Moon 3" data-category="moon">
+    <img src="moon 4.jpg" alt="Moon 4" data-category="moon">
+    <img src="moon 5.jpg" alt="Moon 5" data-category="moon">
+    <img src="moon 6.jpg" alt="Moon 6" data-category="moon">
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" id="close">&times;</span>
+    <button class="btn prev" id="prev">&#10094;</button>
+    <img id="lightbox-img" src="">
+    <button class="btn next" id="next">&#10095;</button>
+  </div>
+
+  <script src="task1.js"></script>
+</body>
+</html>
